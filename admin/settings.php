@@ -134,6 +134,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
                 'notification_email',
                 'company_phone',
                 'company_email',
+                'whatsapp_number',
                 'facebook_url',
                 'instagram_url',
                 'linkedin_url'
@@ -522,6 +523,11 @@ $llmsTxt     = generate_llms_txt();
         <span class="field-hint">Displayed in the footer and contact sections.</span>
       </label>
     </div>
+
+    <label style="margin-bottom:1.25rem;">WhatsApp Number
+      <input type="text" name="whatsapp_number" value="<?= h($settings['whatsapp_number'] ?? '+92 308 8848847') ?>" placeholder="+92 308 8848847">
+      <span class="field-hint">Used for the floating WhatsApp chat button across the website.</span>
+    </label>
 
     <h4 style="margin:1.5rem 0 0.75rem 0;font-size:0.95rem;color:var(--navy);"><i class="ri-share-line"></i> Social Media Profiles</h4>
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.25rem;margin-bottom:1.5rem;">

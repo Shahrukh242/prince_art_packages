@@ -448,7 +448,7 @@
 
   <!-- Floating WhatsApp Contact Button -->
   <?php
-    $waNum = get_setting('whatsapp_number', '+92 300 0803089');
+    $waNum = get_setting('whatsapp_number', '+92 308 8848847');
     $waClean = preg_replace('/[^0-9]/', '', $waNum);
   ?>
   <a href="https://wa.me/<?= h($waClean) ?>" 

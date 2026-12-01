@@ -848,7 +848,8 @@ INSERT INTO `settings` VALUES
 ('smtp_from_name', 'Prince Art Packages'),
 ('smtp_host', 'smtp.gmail.com'),
 ('smtp_port', '587'),
-('smtp_security', 'tls');
+('smtp_security', 'tls'),
+('whatsapp_number', '+92 308 8848847');
 
 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;
 SET SQL_MODE=@OLD_SQL_MODE;
