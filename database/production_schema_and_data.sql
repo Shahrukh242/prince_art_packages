@@ -987,7 +987,7 @@ INSERT INTO `settings` (`setting_key`, `setting_value`) VALUES
 ('smtp_security', 'tls'),
 ('turnstile_secret_key', '1x0000000000000000000000000000000AA'),
 ('turnstile_site_key', '1x00000000000000000000BB'),
-('whatsapp_number', '+92 300 0803089');
+('whatsapp_number', '+92 308 8848847');
 
 --
 -- Indexes for dumped tables
