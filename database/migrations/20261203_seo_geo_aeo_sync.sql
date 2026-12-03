@@ -31,21 +31,21 @@ SET `meta_description` = REPLACE(`meta_description`, '3D-ENGRAVIX', '3D-Engravix
 WHERE `meta_description` LIKE '%3D-ENGRAVIX%';
 
 -- 3. Page Blocks: fix Temper Evident typo, standardize 3D-Engravix™, unify phone numbers
-UPDATE `page_blocks`
-SET `content_value` = REPLACE(`content_value`, 'Temper Evident', 'Tamper Evident')
-WHERE `content_value` LIKE '%Temper Evident%';
+UPDATE `content_blocks`
+SET `content` = REPLACE(`content`, 'Temper Evident', 'Tamper Evident')
+WHERE `content` LIKE '%Temper Evident%';
 
-UPDATE `page_blocks`
-SET `content_value` = REPLACE(`content_value`, '3D-ENGRAVIX™', '3D-Engravix™')
-WHERE `content_value` LIKE '%3D-ENGRAVIX™%';
+UPDATE `content_blocks`
+SET `content` = REPLACE(`content`, '3D-ENGRAVIX™', '3D-Engravix™')
+WHERE `content` LIKE '%3D-ENGRAVIX™%';
 
-UPDATE `page_blocks`
-SET `content_value` = '(021) 35123281'
+UPDATE `content_blocks`
+SET `content` = '(021) 35123281'
 WHERE `block_key` = 'phone_number';
 
-UPDATE `page_blocks`
-SET `content_value` = REPLACE(`content_value`, '+92 21-38893400-3', '(021) 35123281')
-WHERE `content_value` LIKE '%+92 21-38893400-3%';
+UPDATE `content_blocks`
+SET `content` = REPLACE(`content`, '+92 21-38893400-3', '(021) 35123281')
+WHERE `content` LIKE '%+92 21-38893400-3%';
 
 -- 4. Products, Blog Posts, and CTA Buttons: standardize 3D-Engravix™ & Temper Evident
 UPDATE `products`
