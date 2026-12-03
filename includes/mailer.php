@@ -126,7 +126,7 @@ function build_lead_email_html(array $d, string $adminUrl): string {
   <a href="{$adminUrl}" style="display:inline-block;background:linear-gradient(135deg,#0b2545,#173b6c);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:14px 32px;border-radius:8px;">View Full Lead in Admin Dashboard &rarr;</a>
 </td></tr>
 <tr><td style="background:#f9fafb;border-top:1px solid #e5e7eb;padding:18px 32px;text-align:center;">
-  <p style="margin:0;color:#9ca3af;font-size:12px;line-height:1.6;"><strong style="color:#6b7280;">Prince Art Packages</strong> — Pharmaceutical Secondary Packaging<br>Korangi Creek Industrial Park, Karachi, Pakistan<br><a href="tel:+922138893400" style="color:#1c7c8c;">+92 21-38893400-3</a>&nbsp;|&nbsp;<a href="mailto:info@princeartpackages.com" style="color:#1c7c8c;">info@princeartpackages.com</a></p>
+  <p style="margin:0;color:#9ca3af;font-size:12px;line-height:1.6;"><strong style="color:#6b7280;">Prince Art Packages</strong> — Pharmaceutical Secondary Packaging<br>Korangi Creek Industrial Park, Karachi, Pakistan<br><a href="tel:+922135123281" style="color:#1c7c8c;">(021) 35123281</a>&nbsp;|&nbsp;<a href="mailto:info@princeartpackages.com" style="color:#1c7c8c;">info@princeartpackages.com</a></p>
   <p style="margin:8px 0 0;color:#d1d5db;font-size:11px;">This is an automated notification from your website CMS.</p>
 </td></tr>
 </table>

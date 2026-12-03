@@ -267,7 +267,7 @@ function get_all_default_cta_buttons(): array {
             ],
             [
                 'placement'   => 'hero',
-                'label'       => 'Explore 3D-ENGRAVIX™ Technology',
+                'label'       => 'Explore 3D-Engravix™ Technology',
                 'url'         => 'innovation.php',
                 'style'       => 'btn-outline-navy',
                 'icon'        => 'ri-lightbulb-line',

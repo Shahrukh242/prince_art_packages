@@ -139,8 +139,8 @@ require __DIR__ . '/includes/header.php';
       </div>
 
       <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
-        <a href="tel:+922138893400" class="btn btn-navy btn-sm" style="display: inline-flex; align-items: center; gap: 0.4rem;">
-          <i class="ri-phone-line"></i> +92 21-38893400-3
+        <a href="tel:+922135123281" class="btn btn-navy btn-sm" style="display: inline-flex; align-items: center; gap: 0.4rem;">
+          <i class="ri-phone-line"></i> (021) 35123281
         </a>
         <a href="mailto:info@princeartpackages.com" class="btn btn-outline-teal btn-sm" style="display: inline-flex; align-items: center; gap: 0.4rem;">
           <i class="ri-mail-line"></i> info@princeartpackages.com

@@ -561,7 +561,7 @@ require __DIR__ . '/includes/header.php';
             <span class="faq-icon"><i class="ri-add-line"></i></span>
           </summary>
           <div class="faq-answer">
-            <p><?= get_content('about', 'faq_10_a', 'You can easily <a href="contact" class="text-link">request a pharmaceutical packaging quote</a> by submitting our online RFQ form on the Contact page, emailing your technical specifications and dielines directly to info@princeartpackages.com, or calling our technical sales desk at +92 21-38893400-3. Our packaging engineers typically evaluate specifications and deliver a formal quotation within 24 hours.') ?></p>
+            <p><?= get_content('about', 'faq_10_a', 'You can easily <a href="contact" class="text-link">request a pharmaceutical packaging quote</a> by submitting our online RFQ form on the Contact page, emailing your technical specifications and dielines directly to info@princeartpackages.com, or calling our technical sales desk at (021) 35123281. Our packaging engineers typically evaluate specifications and deliver a formal quotation within 24 hours.') ?></p>
           </div>
         </details>
 
@@ -658,7 +658,7 @@ $faqSchema = [
             "name" => strip_tags(get_content('about', 'faq_10_q', 'How can I request a quotation?')),
             "acceptedAnswer" => [
                 "@type" => "Answer",
-                "text" => strip_tags(get_content('about', 'faq_10_a', 'You can request a technical packaging quotation by submitting our online RFQ form on the Contact page, emailing your technical specifications and dielines directly to info@princeartpackages.com, or calling our technical sales desk at +92 21-38893400-3. Our packaging engineers typically evaluate specifications and deliver a formal quotation within 24 hours.'))
+                "text" => strip_tags(get_content('about', 'faq_10_a', 'You can request a technical packaging quotation by submitting our online RFQ form on the Contact page, emailing your technical specifications and dielines directly to info@princeartpackages.com, or calling our technical sales desk at (021) 35123281. Our packaging engineers typically evaluate specifications and deliver a formal quotation within 24 hours.'))
             ]
         ]
     ]

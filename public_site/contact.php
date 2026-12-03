@@ -167,7 +167,7 @@ require __DIR__ . '/includes/header.php';
                 </div>
                 <div class="form-group">
                   <label>Phone / WhatsApp Number</label>
-                  <input type="text" name="phone" class="form-control" placeholder="+92 21-38893400" value="<?= h($_POST['phone'] ?? '') ?>">
+                  <input type="text" name="phone" class="form-control" placeholder="(021) 35123281" value="<?= h($_POST['phone'] ?? '') ?>">
                 </div>
               </div>
 
@@ -229,7 +229,7 @@ require __DIR__ . '/includes/header.php';
                   <i class="ri-phone-line" style="color:var(--teal-brand); font-size:1.35rem;"></i>
                 </span>
                 <div style="color:var(--text-charcoal); font-size:0.92rem;">
-                  <strong style="color:var(--navy-dark);">Tel:</strong> <?= h(get_content('contact', 'phone_number', '+92 21-38893400-3, +92 3122985663')) ?>
+                  <strong style="color:var(--navy-dark);">Tel:</strong> <?= h(get_content('contact', 'phone_number', '(021) 35123281')) ?>
                 </div>
               </li>
               <li style="display:flex; align-items:center; gap:1rem; margin-bottom:1.25rem;">

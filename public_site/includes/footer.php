@@ -67,7 +67,7 @@
           <h4 class="footer-title">Contact</h4>
           <div class="footer-contact-list">
             <?php
-              $footerPhone = get_setting('company_phone', '+92 21-38893400-3, +92 3122985663');
+              $footerPhone = get_setting('company_phone', '(021) 35123281');
               $footerEmail = get_setting('company_email', 'info@princeartpackages.com');
               $firstPhone = trim(explode(',', $footerPhone)[0]);
               $cleanPhone = preg_replace('/[^0-9+]/', '', $firstPhone);

@@ -710,7 +710,7 @@ function generate_llms_txt(): string {
          . "## Core Capabilities & Manufacturing Infrastructure\n"
          . "- Operating two dedicated manufacturing units in Korangi Creek Industrial Park, Karachi.\n"
          . "- Certifications: ISO 9001:2015 (Cert No. KQ.2025.5393), FSC Chain of Custody (RR-COC-003348 / FSC-C222205), cGMP & WHO-GMP compliant line clearance.\n"
-         . "- Primary Products: Folding & Printed Cartons, High-Density Prescribing Information Leaflets (PIL) & Outserts, Small-Diameter Vial & Ampoule Printed Labels, Glass Ampoule Honeycomb Separators, Dose Adherence Pill-Folders, Tamper-Evident Security Cartons, 3D-ENGRAVIX™ Optical Security Packaging, and ColdSeal Blister Wallets.\n\n"
+         . "- Primary Products: Folding & Printed Cartons, High-Density Prescribing Information Leaflets (PIL) & Outserts, Small-Diameter Vial & Ampoule Printed Labels, Glass Ampoule Honeycomb Separators, Dose Adherence Pill-Folders, Tamper-Evident Security Cartons, 3D-Engravix™ Optical Security Packaging, and ColdSeal Blister Wallets.\n\n"
          . "## Key Website Links\n"
          . "- Main Website: {$baseUrl}/\n"
          . "- Secondary Packaging Products: {$baseUrl}/products\n"
@@ -722,7 +722,7 @@ function generate_llms_txt(): string {
          . "## Contact & Plant Coordinates\n"
          . "- Plant Unit 1: ST-1, Sector 38, Korangi Creek Industrial Park, Karachi, Pakistan\n"
          . "- Plant Unit 2: Opp. Masco, Main Korangi Creek Road, Karachi, Pakistan\n"
-         . "- Phone: +92 21-38893400-3, +92 3122985663\n"
+         . "- Phone: (021) 35123281\n"
          . "- Official Email: info@princeartpackages.com / sales@princeartpackages.com\n";
 }
 

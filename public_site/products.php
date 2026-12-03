@@ -211,7 +211,7 @@ require __DIR__ . '/includes/header.php';
               <span class="faq-icon"><i class="ri-add-line"></i></span>
             </summary>
             <div class="faq-answer">
-              <p><?= h(get_content('products', 'faq_8_a', 'You can request physical sample kits, unprinted structural mock-ups, or a formal technical quotation directly through any product page on our website, or by contacting our Technical Sales Desk at +92 21-38893400-3 / sales@princeartpackages.com.')) ?></p>
+              <p><?= h(get_content('products', 'faq_8_a', 'You can request physical sample kits, unprinted structural mock-ups, or a formal technical quotation directly through any product page on our website, or by contacting our Technical Sales Desk at (021) 35123281 / sales@princeartpackages.com.')) ?></p>
             </div>
           </details>
 
