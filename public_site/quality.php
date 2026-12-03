@@ -261,7 +261,8 @@ require __DIR__ . '/includes/header.php';
         
         <div class="cert-meta" style="background: #f8fafc; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color); margin-bottom: 1.25rem;">
           <p style="margin-bottom:0.4rem; font-size: 0.92rem;"><strong>Certificate No:</strong> <code style="background: rgba(212,175,55,0.2); color: var(--navy-dark); padding: 0.2rem 0.5rem; border-radius: 4px; font-weight: 700;"><?= h(get_content('quality', 'fsc_cert_no', 'RR-COC-003348')) ?></code></p>
-          <p style="margin-bottom:0.4rem; font-size: 0.92rem;"><strong>FSC License Code:</strong> <code style="background: rgba(212,175,55,0.2); color: var(--navy-dark); padding: 0.2rem 0.5rem; border-radius: 4px; font-weight: 700;"><?= h(get_content('quality', 'fsc_license', 'FSC-C222205')) ?></code></p>
+          <?php $fscLic = get_content('quality', 'fsc_license', 'FSC-C222205'); ?>
+          <p style="margin-bottom:0.4rem; font-size: 0.92rem;"><strong>FSC License Code:</strong> <a href="https://search.fsc.org/en/?search=<?= urlencode($fscLic) ?>" target="_blank" rel="noopener noreferrer" title="Verify FSC License on official FSC Public Search" style="text-decoration: none;"><code style="background: rgba(212,175,55,0.2); color: var(--navy-dark); padding: 0.2rem 0.5rem; border-radius: 4px; font-weight: 700;"><?= h($fscLic) ?></code></a></p>
           <p style="margin:0; font-size: 0.92rem;"><strong>Standard &amp; Validity:</strong> <?= h(get_content('quality', 'fsc_validity', 'FSC-STD-40-004 (Validity: 19 Nov 2025 – 18 Nov 2030)')) ?></p>
         </div>
         

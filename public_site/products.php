@@ -18,7 +18,7 @@ require __DIR__ . '/includes/header.php';
       <?= h(get_content('products', 'hero_intro', 'High-precision Printed Cartons, prescribing leaflets, printed bottle labels, and protective partitions manufactured under ISO 9001:2015 and cGMP guidelines.')) ?>
     </p>
     <div style="display: flex; gap: 1rem; justify-content: center; align-items: center; margin-top: 1.75rem; flex-wrap: wrap;">
-      <?= render_cta_buttons('products', 'hero', '<a href="contact" class="btn btn-gold btn-lg"><i class="ri-file-list-3-line"></i> Request Quotation &amp; Samples</a><a href="innovation" class="btn btn-outline-white btn-lg" style="color:#ffffff;border-color:rgba(255,255,255,0.4);background:rgba(255,255,255,0.08);"><i class="ri-lightbulb-line"></i> Explore 3D-ENGRAVIX™ Technology</a>') ?>
+      <?= render_cta_buttons('products', 'hero', '<a href="contact" class="btn btn-gold btn-lg"><i class="ri-file-list-3-line"></i> Request Quotation &amp; Samples</a><a href="innovation" class="btn btn-outline-white btn-lg" style="color:#ffffff;border-color:rgba(255,255,255,0.4);background:rgba(255,255,255,0.08);"><i class="ri-lightbulb-line"></i> Explore 3D-Engravix™ Technology</a>') ?>
     </div>
   </div>
 </section>
@@ -129,7 +129,7 @@ require __DIR__ . '/includes/header.php';
               <span class="faq-icon"><i class="ri-add-line"></i></span>
             </summary>
             <div class="faq-answer">
-              <p><?= h(get_content('products', 'faq_1_a', 'We manufacture a specialized range of regulated secondary packaging including high-precision Printed Cartons (RTE, STE, auto-lock crash bottom), Leaf-Inserts (prescribing leaflets and miniature outserts down to 27 GSM), self-adhesive Printed Labels, Honeycomb Separators for glass ampoules and vials, Dose-Adherence Pill-Folders, Tamper-Evident Cartons & Security Seals (EN 16679 compliant), 3D-ENGRAVIX™ Optical Anti-Counterfeit Cartons, and eco-friendly ColdSeal Blister Wallets.')) ?></p>
+              <p><?= h(get_content('products', 'faq_1_a', 'We manufacture a specialized range of regulated secondary packaging including high-precision Printed Cartons (RTE, STE, auto-lock crash bottom), Leaf-Inserts (prescribing leaflets and miniature outserts down to 27 GSM), self-adhesive Printed Labels, Honeycomb Separators for glass ampoules and vials, Dose-Adherence Pill-Folders, Tamper-Evident Cartons & Security Seals (EN 16679 compliant), 3D-Engravix™ Optical Anti-Counterfeit Cartons, and eco-friendly ColdSeal Blister Wallets.')) ?></p>
             </div>
           </details>
 

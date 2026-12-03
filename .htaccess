@@ -6,11 +6,26 @@ Options -Indexes
 RewriteEngine On
 RewriteBase /
 
-# Enforce HTTPS on real deployments while retaining local development access.
+# Enforce HTTPS and non-www canonical host (https://princeartpackages.com) in one hop.
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
 RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
 RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# Consolidate /sitemap to /sitemap.xml
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
+RewriteRule ^sitemap/?$ https://princeartpackages.com/sitemap.xml [R=301,L]
+
+# Redirect trailing slashes on non-directory URLs (/about/ -> /about)
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
+RewriteCond %{REQUEST_METHOD} !POST
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !^/admin/
+RewriteRule ^(.+)/$ https://princeartpackages.com/$1 [R=301,L]
 
 # ------------------------------------------------------------------------------
 # 1. Custom 404 Error Document

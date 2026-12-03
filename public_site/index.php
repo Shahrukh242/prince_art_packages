@@ -136,7 +136,7 @@ $heroCtas = get_cta_buttons('home', 'hero');
         </div>
 
         <div class="hero-image-box">
-          <?= render_image(get_content('home', 'hero_image', 'assets/images/engravix.jpg'), '3D-Engravix Anti-Counterfeit Packaging', '', ['loading' => 'eager', 'fetchpriority' => 'high']) ?>
+          <?= render_image(get_content('home', 'hero_image', 'assets/images/engravix.jpg'), 'ColdSeal blister wallets', '', ['loading' => 'eager', 'fetchpriority' => 'high']) ?>
         </div>
       </div>
     </section>
@@ -147,21 +147,21 @@ $heroCtas = get_cta_buttons('home', 'hero');
         <div class="trust-item">
           <div class="trust-icon"><i class="ri-award-line"></i></div>
           <div class="trust-text">
-            <h4><?= h(get_content('home', 'trust_1_title', 'ISO 9001:2015 Certified')) ?></h4>
+            <span class="trust-title"><?= h(get_content('home', 'trust_1_title', 'ISO 9001:2015 Certified')) ?></span>
             <p><?= h(get_content('home', 'trust_1_text', 'Cert No. KQ.2025.5393 (ASCERT)')) ?></p>
           </div>
         </div>
         <div class="trust-item">
           <div class="trust-icon"><i class="ri-leaf-line"></i></div>
           <div class="trust-text">
-            <h4><?= h(get_content('home', 'trust_2_title', 'FSC Chain of Custody')) ?></h4>
+            <span class="trust-title"><?= h(get_content('home', 'trust_2_title', 'FSC Chain of Custody')) ?></span>
             <p><?= h(get_content('home', 'trust_2_text', 'Cert No. RR-COC-003348 (FSC-C222205)')) ?></p>
           </div>
         </div>
         <div class="trust-item">
           <div class="trust-icon"><i class="ri-shield-star-line"></i></div>
           <div class="trust-text">
-            <h4><?= h(get_content('home', 'trust_3_title', 'cGMP Compliant')) ?></h4>
+            <span class="trust-title"><?= h(get_content('home', 'trust_3_title', 'cGMP Compliant')) ?></span>
             <?php $t3 = get_content('home', 'trust_3_text', 'Strict Line Clearance & QA'); ?>
             <p><?= h($t3 === 'WHO-GMP Manufacturing Standards' ? 'Strict Line Clearance & QA' : $t3) ?></p>
           </div>
@@ -169,14 +169,14 @@ $heroCtas = get_cta_buttons('home', 'hero');
         <div class="trust-item">
           <div class="trust-icon"><i class="ri-capsule-line"></i></div>
           <div class="trust-text">
-            <h4><?= h(get_content('home', 'trust_5_title', 'WHO-GMP Compliant')) ?></h4>
+            <span class="trust-title"><?= h(get_content('home', 'trust_5_title', 'WHO-GMP Compliant')) ?></span>
             <p><?= h(get_content('home', 'trust_5_text', 'Manufacturing Standards')) ?></p>
           </div>
         </div>
         <div class="trust-item">
           <div class="trust-icon"><i class="ri-building-2-line"></i></div>
           <div class="trust-text">
-            <h4><?= h(get_content('home', 'trust_4_title', 'Unit 1 & Unit 2 Plants')) ?></h4>
+            <span class="trust-title"><?= h(get_content('home', 'trust_4_title', 'Unit 1 & Unit 2 Plants')) ?></span>
             <p><?= h(get_content('home', 'trust_4_text', 'Korangi Creek Industrial Park')) ?></p>
           </div>
         </div>
@@ -773,7 +773,7 @@ $heroCtas = get_cta_buttons('home', 'hero');
             </div>
 
             <div class="quote-direct-contact">
-              <strong>Need urgent technical assistance?</strong> Call our packaging specialists directly at <a href="tel:+922135121925">+92 (21) 3512-1925</a> or email <a href="mailto:sales@princeartpackages.com">sales@princeartpackages.com</a>.
+              <strong>Need urgent technical assistance?</strong> Call our packaging specialists directly at <a href="tel:+922135123281">(021) 35123281</a> or email <a href="mailto:sales@princeartpackages.com">sales@princeartpackages.com</a>.
             </div>
           </div>
 

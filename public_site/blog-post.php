@@ -65,7 +65,7 @@ require __DIR__ . '/includes/header.php';
           <i class="ri-calendar-event-line text-teal"></i> Published: <?= h(date('F j, Y', strtotime($post['published_at']))) ?>
         </span>
         <span style="display: flex; align-items: center; gap: 0.4rem;">
-          <i class="ri-user-line text-teal"></i> By Prince Art Packages Technical Desk
+          <i class="ri-user-line text-teal"></i> By Prince Art Packages
         </span>
         <span style="display: flex; align-items: center; gap: 0.4rem;">
           <i class="ri-time-line text-teal"></i> 5 Min Read
@@ -197,17 +197,29 @@ require __DIR__ . '/includes/header.php';
 <?php
 // BlogPosting Structured Data
 if (isset($post) && $post) {
+    $isoDate = '';
+    if (!empty($post['published_at'])) {
+        try {
+            $dt = new DateTime($post['published_at'], new DateTimeZone('UTC'));
+            $dt->setTimezone(new DateTimeZone('Asia/Karachi'));
+            $isoDate = $dt->format('c');
+        } catch (Throwable $e) {
+            $isoDate = $post['published_at'];
+        }
+    }
     $blogSchema = [
         '@context' => 'https://schema.org',
         '@type' => 'BlogPosting',
         'headline' => htmlspecialchars($post['title'] ?? '', ENT_QUOTES, 'UTF-8'),
         'description' => htmlspecialchars(substr(strip_tags($post['excerpt'] ?? $post['content'] ?? ''), 0, 200), ENT_QUOTES, 'UTF-8'),
         'url' => 'https://princeartpackages.com/blog/' . urlencode($post['slug'] ?? ''),
-        'datePublished' => $post['published_at'] ?? '',
-        'dateModified' => $post['published_at'] ?? '',
+        'datePublished' => $isoDate,
+        'dateModified' => $isoDate,
         'author' => [
             '@type' => 'Organization',
-            'name' => 'Prince Art Packages (Private) Limited'
+            'name' => 'Prince Art Packages',
+            'legalName' => 'Prince Art Packages (Private) Limited',
+            'url' => 'https://princeartpackages.com/about'
         ],
         'publisher' => [
             '@type' => 'Organization',

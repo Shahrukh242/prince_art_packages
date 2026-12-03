@@ -386,7 +386,9 @@ a:hover {
   min-width: 0;
 }
 
-.trust-text h4 {
+.trust-text h4,
+.trust-text .trust-title {
+  display: block;
   font-size: 0.85rem;
   font-weight: 700;
   color: var(--navy-brand);

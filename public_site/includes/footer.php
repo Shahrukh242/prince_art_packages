@@ -46,7 +46,7 @@
             <li><a href="product/leaf-inserts">Leaflets &amp; Outserts</a></li>
             <li><a href="product/printed-labels">Printed Labels</a></li>
             <li><a href="product/coldseal-blister-wallet">ColdSeal Blister Wallets</a></li>
-            <li><a href="product/3d-engravix">Anti-Counterfeit Packaging (3D-ENGRAVIX™)</a></li>
+            <li><a href="product/3d-engravix">Anti-Counterfeit Packaging (3D-Engravix™)</a></li>
             <li><a href="product/slider-pack">Slider Pack</a></li>
           </ul>
         </div>
@@ -181,8 +181,8 @@
             <option value="Printed Labels">Printed Labels</option>
             <option value="Honeycomb Separators">Honeycomb Separators</option>
             <option value="pill-folder">pill-folder</option>
-            <option value="Temper Evident Cartons">Temper Evident Cartons &amp; Labels</option>
-            <option value="3D-ENGRAVIX™">3D-ENGRAVIX™</option>
+            <option value="Tamper Evident Cartons">Tamper Evident Cartons &amp; Labels</option>
+            <option value="3D-Engravix™">3D-Engravix™</option>
             <option value="Slider Pack">Slider Pack</option>
             <option value="Cold-seal Wallet">Cold-seal Blister Wallet</option>
             <option value="General Secondary Packaging">General Secondary Packaging</option>
@@ -396,6 +396,13 @@
   </script>
 
   <!-- SEO Structured Data: Organization & Local Business Schema -->
+  <?php
+    $orgSameAs = array_values(array_filter([
+      get_setting('facebook_url', 'https://www.facebook.com/PrinceArtPackages'),
+      get_setting('instagram_url', 'https://www.instagram.com/prince_art_packages/'),
+      get_setting('linkedin_url', 'https://pk.linkedin.com/company/princeartpackages')
+    ]));
+  ?>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -403,8 +410,18 @@
     "name": "Prince Art Packages (Private) Limited",
     "url": "https://princeartpackages.com",
     "logo": "https://princeartpackages.com/assets/images/logo.png",
-    "telephone": "+92-21-38893400",
+    "telephone": "+92-21-35123281",
     "email": "info@princeartpackages.com",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+92-21-35123281",
+        "contactType": "sales",
+        "areaServed": "PK",
+        "availableLanguage": ["English", "Urdu"]
+      }
+    ],
+    "sameAs": <?= json_encode($orgSameAs, JSON_UNESCAPED_SLASHES) ?>,
     "address": [
       {
         "@type": "PostalAddress",
@@ -428,21 +445,13 @@
   }
   </script>
 
-  <!-- SEO Structured Data: WebSite Schema with Sitelinks Searchbox -->
+  <!-- SEO Structured Data: WebSite Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Prince Art Packages (Private) Limited",
-    "url": "https://princeartpackages.com",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://princeartpackages.com/products?q={search_term_string}"
-      },
-      "query-input": "required name=search_term_string"
-    }
+    "url": "https://princeartpackages.com"
   }
   </script>
 

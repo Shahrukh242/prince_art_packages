@@ -180,8 +180,8 @@ require __DIR__ . '/includes/header.php';
                   <option value="Printed Labels" <?= (stripos($reqProduct, 'Label') !== false) ? 'selected' : '' ?>>Printed Labels</option>
                   <option value="Honeycomb Separators" <?= (stripos($reqProduct, 'Honeycomb') !== false) ? 'selected' : '' ?>>Honeycomb Separators</option>
                   <option value="pill-folder" <?= (stripos($reqProduct, 'Pill') !== false) ? 'selected' : '' ?>>pill-folder</option>
-                  <option value="Temper Evident Cartons & Labels" <?= (stripos($reqProduct, 'Temper') !== false || stripos($reqProduct, 'Tamper') !== false) ? 'selected' : '' ?>>Temper Evident Cartons & Labels</option>
-                  <option value="3D-ENGRAVIX" <?= (stripos($reqProduct, '3D') !== false || stripos($reqProduct, 'ENGRAVIX') !== false) ? 'selected' : '' ?>>3D-ENGRAVIX</option>
+                  <option value="Tamper Evident Cartons & Labels" <?= (stripos($reqProduct, 'Temper') !== false || stripos($reqProduct, 'Tamper') !== false) ? 'selected' : '' ?>>Tamper Evident Cartons & Labels</option>
+                  <option value="3D-Engravix™" <?= (stripos($reqProduct, '3D') !== false || stripos($reqProduct, 'ENGRAVIX') !== false) ? 'selected' : '' ?>>3D-Engravix™</option>
                   <option value="Cold-seal Wallet" <?= (stripos($reqProduct, 'Cold') !== false || stripos($reqProduct, 'ColdSeal') !== false) ? 'selected' : '' ?>>Cold-seal Wallet</option>
                   <option value="Others">Others</option>
                 </select>

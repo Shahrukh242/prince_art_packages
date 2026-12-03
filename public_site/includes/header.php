@@ -34,13 +34,21 @@ foreach ($rawNav as $l) {
   <meta name="description" content="<?= h($meta['meta_description']) ?>">
   <meta name="robots" content="index, follow">
   <?php
-  // Canonical URL
-  $proto = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
-  $canonicalBase = rtrim($proto . '://' . ($_SERVER['HTTP_HOST'] ?? 'princeartpackages.com'), '/');
-  // Build clean canonical for this page
+  // Canonical URL (always fixed non-www canonical host on production)
+  $reqHost = $_SERVER['HTTP_HOST'] ?? 'princeartpackages.com';
+  $isLocalHost = (bool)preg_match('/^(localhost|127\.0\.0\.1)(:[0-9]+)?$/i', $reqHost);
+  if ($isLocalHost) {
+    $proto = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+    $canonicalBase = rtrim($proto . '://' . $reqHost, '/');
+  } else {
+    $configuredBase = rtrim(trim((string)get_setting('site_base_url', '')), '/');
+    $canonicalBase = ($configuredBase !== '') ? preg_replace('#^https?://www\.#i', 'https://', $configuredBase) : 'https://princeartpackages.com';
+  }
+  // Build clean canonical for this page (strip query string and trailing slash)
   $reqUri = $_SERVER['REQUEST_URI'] ?? '/';
   $cleanCanon = clean_url($reqUri);
-  $canonPath = ($cleanCanon === '/' || $cleanCanon === $homeUrl) ? '/' : '/' . ltrim(strtok($cleanCanon, '?#'), '/');
+  $rawCanonPath = strtok($cleanCanon, '?#');
+  $canonPath = ($rawCanonPath === '/' || $rawCanonPath === $homeUrl || $rawCanonPath === '') ? '/' : '/' . trim($rawCanonPath, '/');
   $canonical = $canonicalBase . $canonPath;
   // OG image fallback
   $ogImage = $canonicalBase . '/assets/images/engravix.jpg';

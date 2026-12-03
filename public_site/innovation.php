@@ -15,7 +15,7 @@ require __DIR__ . '/includes/header.php';
       <?= h(get_content('innovation', 'hero_title', 'Advanced Packaging Innovations & Anti-Counterfeiting Security')) ?>
     </h1>
     <p style="font-size: 1.12rem; line-height: 1.7; color: rgba(255,255,255,0.88); margin: 0 auto; max-width: 720px;">
-      <?= h(get_content('innovation', 'hero_intro', 'Pioneering eco-friendly ColdSeal blister wallets, sliding pack geometries, electronic QA verification, and proprietary 3D-ENGRAVIX™ optical security structures for pharmaceutical patient safety and brand authentication.')) ?>
+      <?= h(get_content('innovation', 'hero_intro', 'Pioneering eco-friendly ColdSeal blister wallets, sliding pack geometries, electronic QA verification, and proprietary 3D-Engravix™ optical security structures for pharmaceutical patient safety and brand authentication.')) ?>
     </p>
     <div style="display: flex; gap: 1rem; justify-content: center; align-items: center; margin-top: 1.75rem; flex-wrap: wrap;">
       <?= render_cta_buttons('innovation', 'hero', '<a href="contact" class="btn btn-gold btn-lg"><i class="ri-shield-check-line"></i> Request Optical Security Samples</a><a href="contact" class="btn btn-outline-white btn-lg" style="color:#ffffff;border-color:rgba(255,255,255,0.4);background:rgba(255,255,255,0.08);"><i class="ri-file-list-3-line"></i> Request a Quote</a>') ?>
@@ -36,7 +36,7 @@ require __DIR__ . '/includes/header.php';
         <?= h(get_content('innovation', 'sec_h2_title', 'Next-Generation Packaging Engineering for Patient Safety')) ?>
       </h2>
       <p style="font-size: 1.05rem; line-height: 1.75; color: var(--text-body); margin: 0 auto;">
-        <?= h(get_content('innovation', 'sec_h2_intro', 'As pharmaceutical markets face rising counterfeit threats and increasing environmental sustainability requirements, Prince Art Packages invests heavily in proprietary packaging engineering. From heat-free ColdSeal Blister Wallets that preserve temperature-sensitive pharmaceuticals while reducing plastic usage by up to 50%, to our patented 3D-ENGRAVIX™ micro-structured optical security cartons that provide instant ambient-light authentication without requiring electronic scanners, our innovations deliver robust supply chain integrity.')) ?>
+        <?= h(get_content('innovation', 'sec_h2_intro', 'As pharmaceutical markets face rising counterfeit threats and increasing environmental sustainability requirements, Prince Art Packages invests heavily in proprietary packaging engineering. From heat-free ColdSeal Blister Wallets that preserve temperature-sensitive pharmaceuticals while reducing plastic usage by up to 50%, to our patented 3D-Engravix™ micro-structured optical security cartons that provide instant ambient-light authentication without requiring electronic scanners, our innovations deliver robust supply chain integrity.')) ?>
       </p>
     </div>
 

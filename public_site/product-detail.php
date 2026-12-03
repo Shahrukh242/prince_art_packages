@@ -132,7 +132,7 @@ $productSpecsCatalog = [
         ]
     ],
     'temper-evident-cartons' => [
-        'name' => 'Temper Evident Cartons & Labels',
+        'name' => 'Tamper Evident Cartons & Labels',
         'category' => 'SECURITY SEALS',
         'tagline' => 'EN 16679 Compliant Tamper-Evident Cartons & Destructible Fiber-Tear Security Seals',
         'image' => 'assets/images/prod_tamper_labels.jpg',
@@ -155,7 +155,7 @@ $productSpecsCatalog = [
         ]
     ],
     '3d-engravix' => [
-        'name' => '3D-ENGRAVIX™',
+        'name' => '3D-Engravix™',
         'category' => 'OPTICAL ANTI-COUNTERFEIT',
         'tagline' => 'Proprietary Micro-Optic Anti-Counterfeit Security Integrated on Printed Cartons',
         'image' => 'assets/images/engravix.jpg',
@@ -165,7 +165,7 @@ $productSpecsCatalog = [
         'main_applications' => 'High-value branded prescription cartons, Eivita 2 anti-counterfeit blister wallets, antiviral medications, oncology therapies, life-critical antibiotics, and export formulation boxes.',
         'customization' => 'Custom 3D optical depth illusions, multi-axis kinetic motion blade effects, corporate logo flip transformations, angle-dependent color shift seals, and hidden covert micro-text.',
         'key_benefits' => '100% visual authentication under ambient light enables instant verification by pharmacists, doctors, and patients; impossible to duplicate with conventional color copiers or commercial printing.',
-        'overview' => '3D-ENGRAVIX™ is our proprietary overt anti-counterfeit optical technology engineered directly into pharmaceutical printed cartons. Featuring dynamic 3D depth, animated kinetic motion, and color-shifting security seals, it enables doctors, pharmacists, customs inspectors, and patients to authenticate genuine medicine in seconds under normal room lighting without any reader device.',
+        'overview' => '3D-Engravix™ is our proprietary overt anti-counterfeit optical technology engineered directly into pharmaceutical printed cartons. Featuring dynamic 3D depth, animated kinetic motion, and color-shifting security seals, it enables doctors, pharmacists, customs inspectors, and patients to authenticate genuine medicine in seconds under normal room lighting without any reader device.',
         'specs' => [
             'Technology Classification' => 'Micro-structured optical security device directly integrated onto paperboard substrate',
             'Authentication Method' => '100% overt visual verification under ambient room light / daylight (zero electronic readers needed)',
@@ -517,7 +517,7 @@ require __DIR__ . '/includes/header.php';
             <i class="ri-phone-line text-teal"></i>
             <div>
               <span>Technical Sales Desk:</span>
-              <strong>+92 21-38893400-3</strong>
+              <a href="tel:+922135123281" style="color: inherit; text-decoration: none;"><strong>(021) 35123281</strong></a>
             </div>
           </div>
         </div>
