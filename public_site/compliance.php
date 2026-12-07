@@ -1,7 +1,7 @@
 <?php
 $pageSlug = 'compliance';
 $metaTitle = "Compliance Policies & Certifications | Prince Art Packages";
-$metaDesc = "Explore Prince Art Packages verified quality accreditations and corporate governance policies: ISO 9001:2015, FSC COC Certification, Labour Policies, and Anti-Bribery Policy.";
+$metaDesc = "Prince Art Packages compliance: ISO 9001:2015 and FSC Chain of Custody certificates, plus our labour welfare and anti-bribery policies.";
 
 require __DIR__ . '/includes/header.php';
 ?>
