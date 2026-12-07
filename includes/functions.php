@@ -595,22 +595,32 @@ function get_site_base_url(): string {
 function generate_sitemap_xml(): string {
     $pdo = get_db();
     $baseUrl = get_site_base_url();
-    $now = date('Y-m-d');
+
+    // Load real page updated_at dates from DB
+    $pageDates = [];
+    try {
+        $pRows = $pdo->query("SELECT slug, updated_at FROM pages")->fetchAll(PDO::FETCH_ASSOC);
+        foreach ($pRows as $pr) {
+            if (!empty($pr['updated_at'])) {
+                $pageDates[$pr['slug']] = date('Y-m-d', strtotime($pr['updated_at']));
+            }
+        }
+    } catch (\Throwable $e) {}
 
     $corePages = [
-        ['url' => '', 'freq' => 'weekly', 'prio' => '1.0'],
-        ['url' => 'about', 'freq' => 'monthly', 'prio' => '0.8'],
-        ['url' => 'products', 'freq' => 'weekly', 'prio' => '0.9'],
-        ['url' => 'quality', 'freq' => 'monthly', 'prio' => '0.9'],
-        ['url' => 'capabilities', 'freq' => 'monthly', 'prio' => '0.8'],
-        ['url' => 'innovation', 'freq' => 'monthly', 'prio' => '0.8'],
-        ['url' => 'industries', 'freq' => 'monthly', 'prio' => '0.7'],
-        ['url' => 'case-studies', 'freq' => 'monthly', 'prio' => '0.7'],
-        ['url' => 'blog', 'freq' => 'daily', 'prio' => '0.8'],
-        ['url' => 'contact', 'freq' => 'monthly', 'prio' => '0.8'],
-        ['url' => 'privacy', 'freq' => 'yearly', 'prio' => '0.3'],
-        ['url' => 'terms', 'freq' => 'yearly', 'prio' => '0.3'],
-        ['url' => 'compliance', 'freq' => 'monthly', 'prio' => '0.7'],
+        ['url' => '',             'slug' => 'home'],
+        ['url' => 'about',        'slug' => 'about'],
+        ['url' => 'products',     'slug' => 'products'],
+        ['url' => 'quality',      'slug' => 'quality'],
+        ['url' => 'capabilities', 'slug' => 'capabilities'],
+        ['url' => 'innovation',   'slug' => 'innovation'],
+        ['url' => 'industries',   'slug' => 'industries'],
+        ['url' => 'case-studies', 'slug' => 'case-studies'],
+        ['url' => 'blog',         'slug' => 'blog'],
+        ['url' => 'contact',      'slug' => 'contact'],
+        ['url' => 'privacy',      'slug' => 'privacy'],
+        ['url' => 'terms',        'slug' => 'terms'],
+        ['url' => 'compliance',   'slug' => 'compliance'],
     ];
 
     $xml = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n";
@@ -620,38 +630,38 @@ function generate_sitemap_xml(): string {
         $loc = empty($cp['url']) ? $baseUrl . '/' : $baseUrl . '/' . $cp['url'];
         $xml .= "  <url>\n";
         $xml .= "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-        $xml .= "    <lastmod>{$now}</lastmod>\n";
-        $xml .= "    <changefreq>{$cp['freq']}</changefreq>\n";
-        $xml .= "    <priority>{$cp['prio']}</priority>\n";
+        if (!empty($pageDates[$cp['slug']])) {
+            $xml .= "    <lastmod>{$pageDates[$cp['slug']]}</lastmod>\n";
+        }
         $xml .= "  </url>\n";
     }
 
-    // Products — Pretty Canonical URLs
+    // Products - Pretty Canonical URLs
     try {
         $products = $pdo->query("SELECT slug, created_at FROM products WHERE is_published = 1 ORDER BY id ASC")->fetchAll();
         foreach ($products as $pr) {
             $loc = $baseUrl . '/product/' . urlencode($pr['slug']);
-            $mod = !empty($pr['created_at']) ? date('Y-m-d', strtotime($pr['created_at'])) : $now;
             $xml .= "  <url>\n";
             $xml .= "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-            $xml .= "    <lastmod>{$mod}</lastmod>\n";
-            $xml .= "    <changefreq>weekly</changefreq>\n";
-            $xml .= "    <priority>0.85</priority>\n";
+            if (!empty($pr['created_at'])) {
+                $mod = date('Y-m-d', strtotime($pr['created_at']));
+                $xml .= "    <lastmod>{$mod}</lastmod>\n";
+            }
             $xml .= "  </url>\n";
         }
     } catch (\Throwable $e) {}
 
-    // Blog Posts — Pretty Canonical URLs
+    // Blog Posts - Pretty Canonical URLs
     try {
         $posts = $pdo->query("SELECT slug, published_at FROM blog_posts WHERE is_published = 1 ORDER BY published_at DESC")->fetchAll();
         foreach ($posts as $po) {
             $loc = $baseUrl . '/blog/' . urlencode($po['slug']);
-            $mod = !empty($po['published_at']) ? date('Y-m-d', strtotime($po['published_at'])) : $now;
             $xml .= "  <url>\n";
             $xml .= "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-            $xml .= "    <lastmod>{$mod}</lastmod>\n";
-            $xml .= "    <changefreq>monthly</changefreq>\n";
-            $xml .= "    <priority>0.75</priority>\n";
+            if (!empty($po['published_at'])) {
+                $mod = date('Y-m-d', strtotime($po['published_at']));
+                $xml .= "    <lastmod>{$mod}</lastmod>\n";
+            }
             $xml .= "  </url>\n";
         }
     } catch (\Throwable $e) {}
@@ -666,15 +676,12 @@ function generate_sitemap_xml(): string {
                 $loc = (strpos($line, 'http://') === 0 || strpos($line, 'https://') === 0) ? $line : $baseUrl . '/' . ltrim($line, '/');
                 $xml .= "  <url>\n";
                 $xml .= "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-                $xml .= "    <lastmod>{$now}</lastmod>\n";
-                $xml .= "    <changefreq>monthly</changefreq>\n";
-                $xml .= "    <priority>0.7</priority>\n";
                 $xml .= "  </url>\n";
             }
         }
     }
 
-    $xml .= "</urlset>";
+    $xml .= "</urlset>\n";
     return $xml;
 }
 

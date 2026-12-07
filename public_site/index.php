@@ -296,13 +296,41 @@ $heroCtas = get_cta_buttons('home', 'hero');
               </div>
             </div>
 
-            <!-- Card 03: Printed Labels & Tamper-Evident -->
+            <!-- Card: Honeycomb Separators -->
             <div class="card product-slide-card">
-              <?= render_image(get_content('home', 'feat_3_image', 'assets/images/prod_labels.jpg'), 'Printed Labels & Tamper-Evident', 'card-img-top') ?>
+              <?= render_image(get_content('home', 'feat_honeycomb_image', 'assets/images/prod_honeycomb.jpg'), 'Honeycomb separators for glass vials and ampoules', 'card-img-top') ?>
               <div class="card-body">
                 <div class="card-text-content">
-                  <h3 class="card-title"><?= h(get_content('home', 'feat_3_title', 'Printed Labels & Tamper-Evident')) ?></h3>
-                  <p><?= h(get_content('home', 'feat_3_text', 'Precision bottle and container labels for vials, bottles, ampoules, and destructible tamper-evident security seals with 2D barcode serialization.')) ?></p>
+                  <h3 class="card-title"><?= h(get_content('home', 'feat_honeycomb_title', 'Honeycomb Separators')) ?></h3>
+                  <p><?= h(get_content('home', 'feat_honeycomb_text', 'Paperboard honeycomb dividers with 10 to 100 cells that stop glass vials and ampoules breaking in transit. A low-dust alternative to EPS foam.')) ?></p>
+                </div>
+                <div class="card-btn-wrapper">
+                  <?= render_cta_buttons('home', 'feat_honeycomb', '<a href="product/honeycomb-separators" class="btn btn-gold btn-sm">Specifications &rarr;</a>') ?>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card: Pill-Folders -->
+            <div class="card product-slide-card">
+              <?= render_image(get_content('home', 'feat_pill_image', 'assets/images/prod_pill_folders.jpg'), 'Pill-folders with dosing calendar', 'card-img-top') ?>
+              <div class="card-body">
+                <div class="card-text-content">
+                  <h3 class="card-title"><?= h(get_content('home', 'feat_pill_title', 'Pill-Folders')) ?></h3>
+                  <p><?= h(get_content('home', 'feat_pill_text', 'Paperboard medication folders with 7 to 28 day dosing calendars, child-resistant locks and pre-filled syringe wallets.')) ?></p>
+                </div>
+                <div class="card-btn-wrapper">
+                  <?= render_cta_buttons('home', 'feat_pill', '<a href="product/pill-folders" class="btn btn-gold btn-sm">Specifications &rarr;</a>') ?>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 03: Printed Labels -->
+            <div class="card product-slide-card">
+              <?= render_image(get_content('home', 'feat_3_image', 'assets/images/prod_labels.jpg'), 'Printed Labels', 'card-img-top') ?>
+              <div class="card-body">
+                <div class="card-text-content">
+                  <h3 class="card-title"><?= h(get_content('home', 'feat_3_title', 'Printed Labels')) ?></h3>
+                  <p><?= h(get_content('home', 'feat_3_text', 'Self-adhesive roll labels for vials, bottles and ampoules, with 2D barcode serialization and low-temperature adhesives.')) ?></p>
                 </div>
                 <div class="card-btn-wrapper">
                   <?= render_cta_buttons('home', 'feat_labels', '<a href="product/printed-labels" class="btn btn-gold btn-sm">Specifications &rarr;</a>') ?>

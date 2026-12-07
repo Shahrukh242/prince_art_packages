@@ -74,7 +74,7 @@ require __DIR__ . '/includes/header.php';
           <div>
             <?= render_image(get_content('innovation', 'engravix_image', 'assets/images/engravix.jpg'), '3D-Engravix Anti-Counterfeit Packaging', '', ['style' => 'width:100%; border-radius:var(--radius-md);']) ?>
             <div style="margin-top:0.75rem; text-align:center;">
-              <?= render_image('assets/images/prod_eivita.jpg', 'Eivita 2 Blister Wallet with 3D Engravix', '', ['style' => 'width:100%; border-radius:6px; aspect-ratio:16/9; object-fit:cover; border:1px solid rgba(0,0,0,0.08);']) ?>
+              <?= render_image('assets/images/prod_eivita.jpg', 'Eivita 2 Blister Wallet with 3D-Engravix™', '', ['style' => 'width:100%; border-radius:6px; aspect-ratio:16/9; object-fit:cover; border:1px solid rgba(0,0,0,0.08);']) ?>
               <small style="color:var(--text-muted); font-size:0.75rem; font-weight:600; display:block; margin-top:0.25rem;">Eivita 2 Wallet with 3D-Engravix™ Optical Seal</small>
             </div>
           </div>

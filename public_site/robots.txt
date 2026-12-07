@@ -6,4 +6,4 @@ Disallow: /includes/
 Disallow: /scratch/
 Disallow: /database/
 
-Sitemap: https://princeartpackages.com/sitemap
+Sitemap: https://princeartpackages.com/sitemap.xml

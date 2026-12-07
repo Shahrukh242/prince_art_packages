@@ -350,7 +350,8 @@ foreach ($productMediaList as $mItem) {
     }
 }
 
-// SEO Meta setup
+// SEO Meta & Social Share Image setup
+$ogImageOverride = !empty($currentProduct['image']) ? $currentProduct['image'] : 'assets/images/engravix.jpg';
 $metaTitle = !empty($currentProduct['meta_title']) 
     ? $currentProduct['meta_title'] 
     : (!empty($dbProduct['meta_title']) ? $dbProduct['meta_title'] : $currentProduct['name'] . " Specifications | Prince Art Packages");
@@ -493,7 +494,7 @@ require __DIR__ . '/includes/header.php';
             <i class="ri-gallery-line text-teal"></i> Applied Production Examples
           </h4>
           <div style="text-align:center;">
-            <?= render_image('assets/images/prod_eivita.jpg', 'Eivita 2 Blister Wallet with 3D Engravix', '', ['style' => 'width:100%; border-radius:6px; aspect-ratio:16/9; object-fit:cover; border:1px solid #e2e8f0;']) ?>
+            <?= render_image('assets/images/prod_eivita.jpg', 'Eivita 2 Blister Wallet with 3D-Engravix™', '', ['style' => 'width:100%; border-radius:6px; aspect-ratio:16/9; object-fit:cover; border:1px solid #e2e8f0;']) ?>
             <span style="font-size:0.78rem; color:var(--text-body); font-weight:600; display:block; margin-top:0.35rem;">Eivita 2 Blister Wallet with 3D-Engravix™ Optical Seal</span>
           </div>
         </div>

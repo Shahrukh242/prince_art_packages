@@ -71,6 +71,9 @@
               $footerEmail = get_setting('company_email', 'info@princeartpackages.com');
               $firstPhone = trim(explode(',', $footerPhone)[0]);
               $cleanPhone = preg_replace('/[^0-9+]/', '', $firstPhone);
+              if (strpos($cleanPhone, '0') === 0) {
+                  $cleanPhone = '+92' . substr($cleanPhone, 1);
+              }
             ?>
             <a href="tel:<?= $cleanPhone ?>" class="footer-contact-item" title="Phone">
               <i class="ri-phone-fill"></i>

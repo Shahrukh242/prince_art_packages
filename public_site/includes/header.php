@@ -32,7 +32,7 @@ foreach ($rawNav as $l) {
   <base href="<?= htmlspecialchars($baseHref, ENT_QUOTES, 'UTF-8') ?>">
   <title><?= h($meta['meta_title']) ?></title>
   <meta name="description" content="<?= h($meta['meta_description']) ?>">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="<?= htmlspecialchars($metaRobots ?? 'index, follow', ENT_QUOTES, 'UTF-8') ?>">
   <?php
   // Canonical URL (always fixed non-www canonical host on production)
   $reqHost = $_SERVER['HTTP_HOST'] ?? 'princeartpackages.com';
@@ -50,8 +50,14 @@ foreach ($rawNav as $l) {
   $rawCanonPath = strtok($cleanCanon, '?#');
   $canonPath = ($rawCanonPath === '/' || $rawCanonPath === $homeUrl || $rawCanonPath === '') ? '/' : '/' . trim($rawCanonPath, '/');
   $canonical = $canonicalBase . $canonPath;
-  // OG image fallback
-  $ogImage = $canonicalBase . '/assets/images/engravix.jpg';
+  // OG image (per-page override for products/blog, with engravix.jpg fallback)
+  if (!empty($ogImageOverride)) {
+    $ogImage = preg_match('#^https?://#i', $ogImageOverride)
+      ? $ogImageOverride
+      : $canonicalBase . '/' . ltrim($ogImageOverride, '/');
+  } else {
+    $ogImage = $canonicalBase . '/assets/images/engravix.jpg';
+  }
   $ogTitle = $meta['meta_title'] ?? 'Prince Art Packages';
   $ogDesc = $meta['meta_description'] ?? 'ISO 9001:2015 certified pharmaceutical secondary packaging manufacturer in Karachi, Pakistan.';
   ?>

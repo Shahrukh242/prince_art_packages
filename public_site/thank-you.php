@@ -13,8 +13,9 @@ $productName = $leadData['product'] ?? '';
 $leadEmail   = $leadData['email'] ?? '';
 $leadId      = $leadData['id'] ?? (rand(1000, 9999));
 
-// SEO Meta
-$metaTitle = "Thank You | Prince Art Packages";
+// SEO Meta (exclude confirmation page from search index)
+$metaRobots = "noindex, follow";
+$metaTitle  = "Thank You | Prince Art Packages";
 $metaDesc  = "Thank you for contacting Prince Art Packages. Our pharmaceutical packaging engineering team has received your quotation request.";
 
 require __DIR__ . '/includes/header.php';
