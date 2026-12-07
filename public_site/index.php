@@ -657,6 +657,57 @@ $heroCtas = get_cta_buttons('home', 'hero');
     </section>
 
     <!-- SECTION 10 — CLIENTS / TRUST / SOCIAL PROOF -->
+    <!-- CLIENT LOGOS SLIDER -->
+    <?php
+      $clientLogos = [
+        ['file' => 'abbott.png',                  'name' => 'Abbott Laboratories Pakistan Ltd.'],
+        ['file' => 'agp.png',                     'name' => 'AGP Ltd.'],
+        ['file' => 'aja-pharma.png',              'name' => 'AJA Pharmaceutical Industries'],
+        ['file' => 'aspin-pharma.png',            'name' => 'Aspin Pharma (Pvt) Ltd.'],
+        ['file' => 'bio-lab.webp',                'name' => 'Bio-Lab (Pvt) Ltd.'],
+        ['file' => 'corteva.svg',                 'name' => 'Corteva Agriscience Pakistan Ltd.'],
+        ['file' => 'galaxy-nutraceuticals.svg',   'name' => 'Galaxy Nutraceuticals (Pvt) Ltd.'],
+        ['file' => 'genix-pharma.png',            'name' => 'Genix Pharma (Pvt) Ltd.'],
+        ['file' => 'getz-pharma.svg',             'name' => 'Getz Pharma (Pvt) Ltd.'],
+        ['file' => 'gsk.png',                     'name' => 'GlaxoSmithKline Pakistan Ltd.'],
+        ['file' => 'hoechst.svg',                 'name' => 'Hoechst Pakistan Ltd.'],
+        ['file' => 'macter.png',                  'name' => 'Macter International Ltd.'],
+        ['file' => 'martin-dow.svg',              'name' => 'Martin Dow Ltd.'],
+        ['file' => 'nabiqasim.png',               'name' => 'Nabiqasim Industries (Pvt.) Ltd.'],
+        ['file' => 'nouveaux-pharma.svg',         'name' => 'Nouveaux Pharma Ltd.'],
+        ['file' => 'novartis.jpg',                'name' => 'Novartis Pharma (Pakistan) Ltd.'],
+        ['file' => 'obs-pharma.png',              'name' => 'OBS Pharma (Pvt) Ltd.'],
+        ['file' => 'oncogen-pharma.png',          'name' => 'Oncogen Pharma (Pvt) Ltd.'],
+        ['file' => 'pinnacle-biotech.png',        'name' => 'Pinnacle Biotech (Pvt) Ltd.'],
+        ['file' => 'sjg-fazul-ellahie.png',       'name' => 'S. J. & G. Fazul Ellahie (Pvt) Ltd.'],
+        ['file' => 'sanofi.svg',                  'name' => 'Sanofi-Aventis Pakistan Ltd.'],
+        ['file' => 'scilife-pharma.png',          'name' => 'Scilife Pharma (Pvt) Ltd.'],
+        ['file' => 'searle.png',                  'name' => 'Searle Pakistan Ltd.'],
+        ['file' => 'shaigan-healthcare.webp',     'name' => 'Shaigan Healthcare (Pvt) Ltd.'],
+        ['file' => 'shaigan-pharmaceuticals.png', 'name' => 'Shaigan Pharmaceuticals (Pvt) Ltd.'],
+      ];
+    ?>
+    <section class="client-logos-section" aria-label="Our Pharmaceutical Clients">
+      <div class="container">
+        <div class="client-logos-header">
+          <span class="section-subtitle">OUR VALUED CLIENTS</span>
+          <h2>Partnering with Leading Pharmaceutical Brands</h2>
+          <p>Supplying audit-compliant secondary packaging to multinational and national healthcare leaders.</p>
+        </div>
+      </div>
+      <div class="client-logo-marquee">
+        <div class="client-logo-track">
+          <?php for ($loop = 0; $loop < 2; $loop++): ?>
+            <?php foreach ($clientLogos as $cl): ?>
+              <div class="client-logo-card" title="<?= h($cl['name']) ?>"<?= $loop === 1 ? ' aria-hidden="true"' : '' ?>>
+                <img src="assets/images/clients/<?= h($cl['file']) ?>" alt="<?= h($cl['name']) ?>" loading="lazy" decoding="async">
+              </div>
+            <?php endforeach; ?>
+          <?php endfor; ?>
+        </div>
+      </div>
+    </section>
+
     <section class="social-proof-section">
       <div class="container">
         <div class="section-header">
