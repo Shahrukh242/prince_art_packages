@@ -708,7 +708,7 @@ INSERT INTO `cta_buttons` (`id`, `page_id`, `label`, `url`, `action_type`, `styl
 (21, 9, 'How to Contact us', 'contact', 'link', 'btn-gold', 'ri-file-list-3-line', 'industries_banner', 10, 1),
 (22, 14, 'Request an Audit & Verification Samples', 'contact', 'link', 'btn-gold', 'ri-shield-check-line', 'case_studies_bottom', 10, 1),
 (23, 11, 'Discuss Your Packaging Requirements', 'contact', 'link', 'btn-gold', 'ri-mail-send-line', 'blog_bottom', 10, 1),
-(24, 5, 'Submit Quotation Request', '#', 'link', 'btn-gold', 'ri-send-plane-fill', 'form_submit', 10, 1),
+(24, 5, 'Submit', '#', 'link', 'btn-gold', 'ri-send-plane-fill', 'form_submit', 10, 1),
 (25, 7, 'Discuss Your Requirement', 'contact', 'link', 'btn-gold', NULL, 'cta_top', 0, 1),
 (26, 7, 'Discuss Your Requirement', 'contact', 'link', 'btn-gold', NULL, 'cta_mid', 0, 1),
 (27, 7, 'Discuss Your Requirement', 'contact', 'link', 'btn-gold', NULL, 'cta_bottom', 0, 1),

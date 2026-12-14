@@ -675,7 +675,7 @@ $heroCtas = get_cta_buttons('home', 'hero');
         ['file' => 'martin-dow.svg',              'name' => 'Martin Dow Ltd.'],
         ['file' => 'nabiqasim.png',               'name' => 'Nabiqasim Industries (Pvt.) Ltd.'],
         ['file' => 'nouveaux-pharma.svg',         'name' => 'Nouveaux Pharma Ltd.'],
-        ['file' => 'novartis.jpg',                'name' => 'Novartis Pharma (Pakistan) Ltd.'],
+        ['file' => 'novartis.png',                'name' => 'Novartis Pharma (Pakistan) Ltd.'],
         ['file' => 'obs-pharma.png',              'name' => 'OBS Pharma (Pvt) Ltd.'],
         ['file' => 'oncogen-pharma.png',          'name' => 'Oncogen Pharma (Pvt) Ltd.'],
         ['file' => 'pinnacle-biotech.png',        'name' => 'Pinnacle Biotech (Pvt) Ltd.'],

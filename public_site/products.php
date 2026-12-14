@@ -90,7 +90,7 @@ require __DIR__ . '/includes/header.php';
             </div>
             <div class="btn-quote-wrapper">
               <a href="product/<?= urlencode($slug) ?>" class="btn btn-outline-teal btn-sm" style="width:100%; text-align:center;">
-                <i class="ri-file-list-3-line"></i> View Specifications &rarr;
+                <i class="ri-file-list-3-line"></i> More Details &rarr;
               </a>
             </div>
           </div>
