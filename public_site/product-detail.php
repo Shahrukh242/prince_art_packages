@@ -418,7 +418,7 @@ require __DIR__ . '/includes/header.php';
       <div class="product-visual-col">
         
         <!-- Main Product Image Frame (Click to Zoom in Lightbox) -->
-        <div class="product-image-card" id="mainProductImageContainer" style="margin-bottom: <?= !empty($productMediaList) ? '0.75rem' : '1.5rem' ?>; cursor: pointer; position: relative;" onclick="openCurrentImageLightbox()" title="Click to view fullscreen">
+        <div class="product-image-card" id="mainProductImageContainer" style="margin-bottom: 0.75rem; cursor: pointer; position: relative;" onclick="openCurrentImageLightbox()" title="Click to view fullscreen">
           <img id="mainProductImage" src="<?= h($currentProduct['image']) ?>" alt="<?= h($currentProduct['name']) ?>" class="product-detail-main-img" style="width:100%; aspect-ratio:4/3; object-fit:cover; display:block; transition: opacity 0.2s ease-in-out;" loading="eager">
           <div class="product-image-caption" id="mainProductCaption" style="display:flex; justify-content:space-between; align-items:center;">
             <span><i class="ri-checkbox-circle-fill text-teal"></i> <span id="mainProductCaptionText">Pharmaceutical Secondary Packaging Standard</span></span>
@@ -426,12 +426,18 @@ require __DIR__ . '/includes/header.php';
           </div>
         </div>
 
-        <?php if (!empty($productMediaList)): ?>
-        <!-- Interactive Media Thumbnails Bar -->
+        <?php
+          $extraImagesCount = 0;
+          foreach ($productImages as $pImgCount) {
+            if ($pImgCount['media_url'] !== $currentProduct['image']) $extraImagesCount++;
+          }
+          $galleryTotalCount = 1 + $extraImagesCount + count($productVideos);
+        ?>
+        <!-- Interactive Media Thumbnails Bar (Always shown on all products) -->
         <div class="card" style="background:#ffffff; border:1px solid var(--border-color); border-radius:8px; padding:0.85rem; margin-bottom:1.5rem; box-shadow:var(--shadow-sm);">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.6rem;">
             <span style="font-size:0.8rem; font-weight:700; color:var(--navy-dark); text-transform:uppercase; letter-spacing:0.04em; display:flex; align-items:center; gap:0.4rem;">
-              <i class="ri-gallery-line text-teal"></i> Visual Gallery &amp; Demos (<?= count($productMediaList) ?>)
+              <i class="ri-gallery-line text-teal"></i> Visual Gallery &amp; Demos (<?= $galleryTotalCount ?>)
             </span>
             <button type="button" onclick="openCurrentImageLightbox()" style="font-size:0.75rem; color:var(--teal-primary); font-weight:600; background:none; border:none; cursor:pointer; padding:0; display:inline-flex; align-items:center; gap:0.25rem;">
               <i class="ri-zoom-in-line"></i> Fullscreen Zoom
@@ -468,7 +474,6 @@ require __DIR__ . '/includes/header.php';
             <?php endforeach; ?>
           </div>
         </div>
-        <?php endif; ?>
 
         <?php if ($currentSlug === 'coldseal-blister-wallet'): ?>
         <!-- ColdSeal Real Production Formats & Tools Showcase -->
